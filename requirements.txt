@@ -1,0 +1,8 @@
+# Este proyecto no tiene dependencias externas.
+# Usa unicamente la biblioteca estandar de Python: turtle, heapq,
+# itertools, collections, time, random.
+#
+# Requisito del sistema (no via pip):
+#   - tkinter, necesario para que 'turtle' pueda abrir una ventana grafica.
+#   - En Debian/Ubuntu: sudo apt-get install python3-tk
+#   - En Windows/Mac: normalmente ya viene incluido con Python.
