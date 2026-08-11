@@ -4,11 +4,11 @@ Visualizador interactivo de algoritmos de búsqueda de caminos, construido en Py
 
 ![Vista previa](assets/preview.png)
 
-## 🎯 Por qué este proyecto
+## Por qué este proyecto
 
 El pathfinding no es un ejercicio académico: es el corazón de sistemas de navegación GPS, motores de IA en videojuegos, planificación de rutas en robótica y optimización logística. Este proyecto implementa y compara cuatro enfoques distintos al mismo problema, con métricas reales para justificar cuál usar y cuándo.
 
-## ✨ Características
+## Características
 
 - **4 algoritmos implementados desde cero**: BFS, DFS, Dijkstra y A* (con heurística Manhattan), cada uno como función pura, desacoplada de la interfaz gráfica.
 - **Terreno con costo variable**: no todas las celdas cuestan lo mismo atravesarlas así se demuestra por qué Dijkstra/A* superan a BFS cuando hay pesos.
@@ -18,7 +18,7 @@ El pathfinding no es un ejercicio académico: es el corazón de sistemas de nave
 - **Suite de pruebas** (`tests/test_algorithms.py`) que valida la corrección de los 4 algoritmos de forma independiente a la interfaz gráfica.
 - **Arquitectura en capas**: modelo de datos (`grid.py`), lógica pura (`algorithms.py`), presentación (`renderer.py`) e interacción (`controller.py`) completamente separados.
 
-## 📊 Resultado real de una corrida de prueba
+## Resultado real de una corrida de prueba
 
 En un laberinto de ejemplo con 10x10 celdas y un solo corredor disponible:
 
@@ -31,14 +31,14 @@ En un laberinto de ejemplo con 10x10 celdas y un solo corredor disponible:
 
 Esto no es una afirmación teórica es la salida real de `tests/test_algorithms.py` en este repositorio.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Python 3** (sin dependencias externas)
 - **Turtle** (librería estándar) para el renderizado
 - Estructuras de datos: colas, pilas y colas de prioridad (`heapq`)
 - Complejidad algorítmica aplicada, no solo teórica
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 pathfinding-visualizer/
@@ -60,7 +60,7 @@ pathfinding-visualizer/
     └── controller.py            # maneja clics, teclado y estadísticas en pantalla
 ```
 
-## 🚀 Cómo ejecutarlo
+## Cómo ejecutarlo
 
 Requiere Python 3 con soporte de `tkinter` (usado internamente por `turtle`).
 
@@ -87,7 +87,7 @@ python3 -m src.main
 | Limpiar solo la búsqueda | Tecla `R` |
 | Limpiar todo el tablero | Tecla `C` |
 
-## ✈️ Correr las pruebas
+## Correr las pruebas
 
 ```bash
 python3 tests/test_algorithms.py
@@ -95,7 +95,7 @@ python3 tests/test_algorithms.py
 
 Valida que los 4 algoritmos encuentren caminos correctos, que BFS/A* coincidan en la longitud óptima, y que Dijkstra respete correctamente los costos de terreno.
 
-## 🧠 Qué demuestra este proyecto
+## Qué demuestra este proyecto
 
 - Implementación correcta de algoritmos de grafos clásicos (no copiados de una librería).
 - Separación de responsabilidades: modelo, lógica, presentación e interacción en módulos independientes.
@@ -103,10 +103,10 @@ Valida que los 4 algoritmos encuentren caminos correctos, que BFS/A* coincidan e
 - Pensamiento en términos de complejidad y rendimiento, con métricas reales para respaldarlo.
 - Buenas prácticas: pruebas automatizadas, configuración centralizada, documentación clara.
 
-## 📄 Licencia
+## Licencia
 
 MIT — ver [LICENSE](LICENSE).
 
-## 👤 Autor
+## Autor
 
 Cristian Camilo Duque Franco — Estudiante de Análisis y Desarrollo de Software (SENA)
